@@ -16,22 +16,17 @@
       --bad: #ef4444;
       --border: rgba(255, 255, 255, 0.14);
     }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
       min-height: 100vh;
       display: grid;
       place-items: center;
       padding: 24px;
-      background:
-        linear-gradient(rgba(10, 13, 19, 0.62), rgba(10, 13, 19, 0.78)),
-        url("./bg.jpg") center / cover no-repeat fixed;
+      background: linear-gradient(rgba(10, 13, 19, 0.62), rgba(10, 13, 19, 0.78)), url("./bg.jpg") center / cover no-repeat fixed;
       color: var(--text);
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
     }
-
     .app {
       width: 100%;
       max-width: 680px;
@@ -43,7 +38,6 @@
       padding: 28px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
     }
-
     .topbar {
       display: flex;
       justify-content: space-between;
@@ -53,7 +47,6 @@
       color: var(--muted);
       font-size: 0.9rem;
     }
-
     .progress-wrap {
       height: 6px;
       background: rgba(255, 255, 255, 0.12);
@@ -61,14 +54,12 @@
       overflow: hidden;
       margin-bottom: 24px;
     }
-
     .progress-bar {
       height: 100%;
       width: 0%;
       background: var(--accent);
       transition: width 0.25s ease;
     }
-
     .tag {
       display: inline-block;
       font-size: 0.78rem;
@@ -81,48 +72,13 @@
       border-radius: 999px;
       margin-bottom: 12px;
     }
-
-    h1, h2 {
-      margin: 0 0 12px;
-      line-height: 1.25;
-    }
-
-    .intro-title {
-      font-size: clamp(2rem, 5vw, 2.8rem);
-      margin-bottom: 24px;
-    }
-
-    .emoji-page {
-      text-align: center;
-      padding: 24px 0 12px;
-    }
-
-    .emoji-giant {
-      font-size: clamp(4.5rem, 16vw, 7.5rem);
-      line-height: 1.1;
-      margin-bottom: 14px;
-    }
-
-    .reaction-text {
-      font-size: 1.6rem;
-      font-weight: 700;
-      margin-bottom: 24px;
-    }
-
-    .preview-body {
-      color: var(--muted);
-      font-size: 1.05rem;
-      line-height: 1.65;
-      margin-bottom: 24px;
-      white-space: pre-line;
-    }
-
-    .options {
-      display: grid;
-      gap: 12px;
-      margin: 20px 0;
-    }
-
+    h1, h2 { margin: 0 0 12px; line-height: 1.25; }
+    .intro-title { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 24px; }
+    .emoji-page { text-align: center; padding: 24px 0 12px; }
+    .emoji-giant { font-size: clamp(4.5rem, 16vw, 7.5rem); line-height: 1.1; margin-bottom: 14px; }
+    .reaction-text { font-size: 1.6rem; font-weight: 700; margin-bottom: 24px; }
+    .preview-body { color: var(--muted); font-size: 1.05rem; line-height: 1.65; margin-bottom: 24px; white-space: pre-line; }
+    .options { display: grid; gap: 12px; margin: 20px 0; }
     button.option {
       display: flex;
       align-items: center;
@@ -138,15 +94,12 @@
       cursor: pointer;
       transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease;
     }
-
     button.option:hover:not(:disabled) {
       border-color: var(--accent);
       background: rgba(28, 36, 52, 0.95);
       transform: translateY(-1px);
     }
-
     button.option:disabled { cursor: default; }
-
     .key-badge {
       flex: 0 0 28px;
       height: 28px;
@@ -158,33 +111,12 @@
       font-weight: 600;
       font-size: 0.85rem;
     }
-
-    .option.correct {
-      border-color: var(--ok);
-      background: rgba(34, 197, 94, 0.18);
-    }
-
-    .option.wrong {
-      border-color: var(--bad);
-      background: rgba(239, 68, 68, 0.18);
-    }
-
-    .feedback {
-      min-height: 24px;
-      margin: 12px 0 18px;
-      font-size: 0.98rem;
-      color: var(--muted);
-    }
-
+    .option.correct { border-color: var(--ok); background: rgba(34, 197, 94, 0.18); }
+    .option.wrong { border-color: var(--bad); background: rgba(239, 68, 68, 0.18); }
+    .feedback { min-height: 24px; margin: 12px 0 18px; font-size: 0.98rem; color: var(--muted); }
     .feedback.ok { color: var(--ok); }
     .feedback.bad { color: var(--bad); }
-
-    .actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-    }
-
+    .actions { display: flex; justify-content: flex-end; gap: 10px; }
     button.primary, button.secondary {
       padding: 12px 20px;
       border-radius: 10px;
@@ -192,33 +124,16 @@
       font-size: 0.98rem;
       cursor: pointer;
     }
-
-    button.primary {
-      border: 0;
-      background: var(--accent);
-      color: #fff;
-    }
-
+    button.primary { border: 0; background: var(--accent); color: #fff; }
     button.primary:hover { background: var(--accent-hover); }
     button.primary:disabled { opacity: 0.45; cursor: not-allowed; }
-
     button.secondary {
       border: 1px solid var(--border);
       background: rgba(255, 255, 255, 0.08);
       color: var(--text);
     }
-
-    button.secondary:hover {
-      border-color: var(--accent);
-      background: rgba(255, 255, 255, 0.14);
-    }
-
-    .score-big {
-      font-size: 2.4rem;
-      font-weight: 700;
-      margin: 8px 0 18px;
-      color: var(--ok);
-    }
+    button.secondary:hover { border-color: var(--accent); background: rgba(255, 255, 255, 0.14); }
+    .score-big { font-size: 2.4rem; font-weight: 700; margin: 8px 0 18px; color: var(--ok); }
   </style>
 </head>
 <body>
@@ -235,30 +150,18 @@
 
   <script>
     const WRONG_RETRY_MESSAGE = "ooh don't worry it's a gift I will let you try again";
-    const APOLOGY_GAME_OVER_MESSAGE =
-      "sorry that I draged you into this bulshit maybe the next thing may cheer you on";
+    const APOLOGY_GAME_OVER_MESSAGE = "sorry to make you play this awful game , I hope you like the next gift, here is a kinder Joy to warm up your heart";
     const GODDESS_GAME_OVER_MESSAGE = "I hope thi enjoyed this humble game";
     const DEFAULT_GAME_OVER_MESSAGE = "thank you for playing this game";
 
     const GAME_SLIDES = [
-      {
-        id: "intro",
-        type: "intro",
-        text: "Are you ready?",
-        buttonText: "Next"
-      },
-      {
-        id: "preview_simple",
-        type: "preview",
-        title: "Let's keep it simple",
-        text: "",
-        buttonText: "Next"
-      },
+      { id: "intro", type: "intro", text: "Are you ready?", buttonText: "Next" },
+      { id: "preview_simple", type: "preview", title: "Let's keep it simple", text: "", buttonText: "Next" },
       {
         id: "q_name",
         type: "question",
         question: "What is your name?",
-        options: ["Konapala shrestha", "goddess shrestha"],
+        options: ["Konapala drishiya", "goddess drishiya"],
         answerIndices: [0, 1],
         optionNextSlides: {
           1: {
@@ -272,17 +175,23 @@
         id: "q_first_meet",
         type: "question",
         question: "When did I first meet you?",
-        options: [
-          "in temple",
-          "in but although that time was not plesent",
-          "in movies",
-          "bhug be neahi bolna"
-        ],
-        answerIndices: [1],
+        options: ["in a random text", "in a temple", "in movies", "bhug be neahi bolna"],
+        answerIndices: [0, 3],
         optionNextSlides: {
+          0: {
+            type: "reaction",
+            text: "you where head for heals for me",
+            buttonText: "Next"
+          },
+          2: {
+            type: "reaction",
+            text: "I wish",
+            buttonText: "Try Again",
+            repeatQuestion: true
+          },
           3: {
             type: "reaction",
-            emoji: "😭",
+            emoji: "😭😭😭😭😭😭",
             buttonText: "Next"
           }
         }
@@ -290,21 +199,28 @@
       {
         id: "q_first_meeting_activity",
         type: "question",
-        question: "what where we doing in over first meeting that I count",
+        question: "what where we doing in over first meeting irl",
         options: [
           "playing badminton",
-          "what we where doing yesterday",
-          "playing chess",
-          "bakchodi behanchod"
+          "what we where doing last time",
+          "bakchodi behanchod",
+          "playing chess"
         ],
         answerIndices: [0, 1],
         optionNextSlides: {
+          0: { type: "reaction", text: "yup", buttonText: "Next" },
+          1: { type: "reaction", text: "aai", buttonText: "Next" },
+          2: {
+            type: "reaction",
+            text: "wo to hum normally kerte hi hai pur us din neahi",
+            buttonText: "Try Again",
+            repeatQuestion: true
+          },
           3: {
             type: "reaction",
-            text: "aai",
-            emoji: "😎",
-            status: "wrong",
-            buttonText: "Next"
+            text: "not then but you wanna play now",
+            buttonText: "Try Again",
+            repeatQuestion: true
           }
         }
       },
@@ -315,65 +231,49 @@
         options: ["yes", "no"],
         answerIndices: [0, 1],
         optionNextSlides: {
-          0: {
-            type: "reaction",
-            emoji: "🤯",
-            text: "really thank you",
-            buttonText: "Next"
-          },
-          1: {
-            type: "reaction",
-            text: "fuck you bitch",
-            buttonText: "Next"
-          }
+          0: { type: "reaction", text: "let's go", buttonText: "Next" },
+          1: { type: "final_text", tag: "Game Over", text: "", isGameOver: true, dynamicNoEnding: true }
         }
       },
       {
         id: "q_first_place",
         type: "question",
         question: "what was the place we first went to together",
-        options: [
-          "Magneto",
-          "zora",
-          "Marine drive",
-          "yah sab yad rakhte baithungi kya"
-        ],
+        options: ["Magneto", "zora", "Marine drive", "yah sab yad rakhte baithungi kya"],
         answerIndices: [1, 3],
         optionNextSlides: {
-          1: {
+          0: {
             type: "reaction",
-            text: "you remember ❤️",
-            buttonText: "Next"
+            text: "we went somewhere better",
+            buttonText: "Try Again",
+            repeatQuestion: true
           },
-          3: {
+          1: { type: "reaction", text: "you remember ❤️", buttonText: "Next" },
+          2: {
             type: "reaction",
-            text: "bhad mein Ja",
-            buttonText: "Next"
-          }
+            text: "we went somewhere way way better",
+            buttonText: "Try Again",
+            repeatQuestion: true
+          },
+          3: { type: "reaction", text: "fuck you bitch", buttonText: "Next" }
         }
       },
       {
         id: "q_food",
         type: "question",
         question: "what did we eat there",
-        options: [
-          "Raman",
-          "dimsum",
-          "we actually ate both",
-          "aur aise question mat poochh"
-        ],
+        options: ["Raman", "dimsum", "we actually ate both", "aur aise question mat poochh"],
         answerIndices: [0, 1, 2, 3],
+        optionNextSlides: {
+          0: { type: "reaction", text: "it was tasty but we also ate something better", buttonText: "Next" },
+          1: { type: "reaction", text: "was the best but we also ate one more thing", buttonText: "Next" },
+          2: { type: "reaction", text: "can I have that days photo please", buttonText: "Next" }
+        },
         optionNextQueue: {
           3: [
-            {
-              type: "reaction",
-              text: "okay band kar deta hun hope you like the next gift",
-              buttonText: "Next"
-            },
-            {
-              type: "final_text",
-              text: "game over with a kinder Joy"
-            }
+            { type: "reaction", text: "bhad mai ja", buttonText: "Next" },
+            { type: "reaction", text: "okay band kar deta hun hope you like the next gift", buttonText: "Next" },
+            { type: "final_text", text: "game over with a kinder Joy" }
           ]
         }
       },
@@ -399,48 +299,28 @@
     const stepLabel = document.getElementById("stepLabel");
     const scoreLabel = document.getElementById("scoreLabel");
     const progressBar = document.getElementById("progressBar");
-
     const totalQuestions = GAME_SLIDES.filter(s => s.type === "question").length;
 
     function normalizeChoice(val) {
-      return String(val || "")
-        .trim()
-        .toLowerCase()
-        .replace(/\s+/g, " ");
+      return String(val || "").trim().toLowerCase().replace(/\s+/g, " ");
     }
-
-    function choseNoOnExcited() {
-      return normalizeChoice(chosenAnswers.q_excited) === "no";
-    }
-
     function choseAllFedUpOptions() {
       const c2 = normalizeChoice(chosenAnswers.q_first_meet);
       const c5 = normalizeChoice(chosenAnswers.q_first_place);
       const c6 = normalizeChoice(chosenAnswers.q_food);
-
       const matchQ2 = c2 === "bhug be neahi bolna";
       const matchQ5 = c5 === "yah sab yad rakhte baithungi kya";
-      const matchQ6 =
-        c6 === "aur aise question mat poochh" ||
-        c6 === "aur aise question mat pooch";
-
+      const matchQ6 = c6 === "aur aise question mat poochh" || c6 === "aur aise question mat pooch";
       return matchQ2 && matchQ5 && matchQ6;
     }
-
     function isGoddess() {
       return normalizeChoice(chosenAnswers.q_name) === "goddess shrestha";
     }
-
     function getEndingMessage() {
-      if (choseAllFedUpOptions()) {
-        return APOLOGY_GAME_OVER_MESSAGE;
-      }
-      if (isGoddess()) {
-        return GODDESS_GAME_OVER_MESSAGE;
-      }
+      if (choseAllFedUpOptions()) return APOLOGY_GAME_OVER_MESSAGE;
+      if (isGoddess()) return GODDESS_GAME_OVER_MESSAGE;
       return DEFAULT_GAME_OVER_MESSAGE;
     }
-
     function resetGame() {
       index = 0;
       score = 0;
@@ -449,17 +329,14 @@
       Object.keys(chosenAnswers).forEach(k => delete chosenAnswers[k]);
       render();
     }
-
     function getCorrectIndices(slide) {
       if (Array.isArray(slide.answerIndices)) return slide.answerIndices;
       if (typeof slide.answerIndex === "number") return [slide.answerIndex];
       return [];
     }
-
     function getCurrentSlide() {
       return queuedSlides.length > 0 ? queuedSlides[0] : GAME_SLIDES[index];
     }
-
     function updateHud() {
       scoreLabel.textContent = `Score: ${score} / ${totalQuestions}`;
       if (queuedSlides.length > 0) {
@@ -473,12 +350,10 @@
         progressBar.style.width = "100%";
       }
     }
-
     function render() {
       answered = false;
       canRetry = false;
       updateHud();
-
       if (queuedSlides.length === 0 && index >= GAME_SLIDES.length) {
         const endingText = getEndingMessage();
         stage.innerHTML = `
@@ -486,73 +361,52 @@
           <h2>Game Over</h2>
           <p class="preview-body">${escapeHtml(endingText)}</p>
           <div class="score-big">${score} / ${totalQuestions}</div>
-          <div class="actions">
-            <button class="primary" id="restartBtn">Play Again</button>
-          </div>
+          <div class="actions"><button class="primary" id="restartBtn">Play Again</button></div>
         `;
         document.getElementById("restartBtn").onclick = resetGame;
         return;
       }
-
       const slide = getCurrentSlide();
-
       if (slide.type === "intro") {
         stage.innerHTML = `
           <h1 class="intro-title">${escapeHtml(slide.text)}</h1>
-          <div class="actions">
-            <button class="primary" id="nextBtn">${escapeHtml(slide.buttonText || "Next")}</button>
-          </div>
+          <div class="actions"><button class="primary" id="nextBtn">${escapeHtml(slide.buttonText || "Next")}</button></div>
         `;
         document.getElementById("nextBtn").onclick = nextSlide;
         return;
       }
-
       if (slide.type === "preview") {
-        const bodyHtml = slide.text
-          ? `<p class="preview-body">${escapeHtml(slide.text)}</p>`
-          : "";
+        const bodyHtml = slide.text ? `<p class="preview-body">${escapeHtml(slide.text)}</p>` : "";
         stage.innerHTML = `
           <span class="tag">Preview</span>
           <h2>${escapeHtml(slide.title)}</h2>
           ${bodyHtml}
-          <div class="actions">
-            <button class="primary" id="nextBtn">${escapeHtml(slide.buttonText || "Continue")}</button>
-          </div>
+          <div class="actions"><button class="primary" id="nextBtn">${escapeHtml(slide.buttonText || "Continue")}</button></div>
         `;
         document.getElementById("nextBtn").onclick = nextSlide;
         return;
       }
-
       if (slide.type === "final_text") {
         const tagHtml = slide.tag ? `<span class="tag">${escapeHtml(slide.tag)}</span>` : "";
-        const scoreHtml = slide.isGameOver
-          ? `<div class="score-big">${score} / ${totalQuestions}</div>`
-          : "";
+        const scoreHtml = slide.isGameOver ? `<div class="score-big">${score} / ${totalQuestions}</div>` : "";
         stage.innerHTML = `
           <div class="emoji-page">
             ${tagHtml}
             <div class="reaction-text">${escapeHtml(slide.text)}</div>
             ${scoreHtml}
-            <div class="actions">
-              <button class="primary" id="restartBtn">Play Again</button>
-            </div>
+            <div class="actions"><button class="primary" id="restartBtn">Play Again</button></div>
           </div>
         `;
         document.getElementById("restartBtn").onclick = resetGame;
         return;
       }
-
       if (slide.type === "reaction") {
         const isEndAfter = queuedSlides.length === 0 && index >= GAME_SLIDES.length - 1;
-        const statusHtml = slide.status === "wrong"
+        const statusHtml = slide.status === "wrong" && !slide.text
           ? `<div class="feedback bad">${escapeHtml(WRONG_RETRY_MESSAGE)}</div>`
           : "";
-        const emojiHtml = slide.emoji
-          ? `<div class="emoji-giant">${escapeHtml(slide.emoji)}</div>`
-          : "";
-        const textHtml = slide.text
-          ? `<div class="reaction-text">${escapeHtml(slide.text)}</div>`
-          : "";
+        const emojiHtml = slide.emoji ? `<div class="emoji-giant">${escapeHtml(slide.emoji)}</div>` : "";
+        const textHtml = slide.text ? `<div class="reaction-text">${escapeHtml(slide.text)}</div>` : "";
         stage.innerHTML = `
           <div class="emoji-page">
             ${emojiHtml}
@@ -566,16 +420,13 @@
         document.getElementById("nextBtn").onclick = nextSlide;
         return;
       }
-
       const optionsHtml = slide.options.map((opt, i) => `
         <button class="option" data-idx="${i}">
           <span class="key-badge">${LETTERS[i] || i + 1}</span>
           <span>${escapeHtml(opt)}</span>
         </button>
       `).join("");
-
-      const isLast = index === GAME_SLIDES.length - 1 && !slide.isBonusQuestion;
-
+      const isLast = index === GAME_SLIDES.length - 1 && !slide.isBonusQuestion && !slide.isFinalGiftQuestion;
       stage.innerHTML = `
         <span class="tag">${slide.isBonusQuestion ? "Bonus Question" : "Question"}</span>
         <h2>${escapeHtml(slide.question)}</h2>
@@ -585,7 +436,6 @@
           <button class="primary" id="nextBtn" disabled>${isLast ? "Finish" : "Next"}</button>
         </div>
       `;
-
       stage.querySelectorAll("button.option").forEach(btn => {
         btn.addEventListener("click", () => selectAnswer(Number(btn.dataset.idx)));
       });
@@ -595,58 +445,64 @@
     function selectAnswer(choiceIdx) {
       if (answered) return;
       answered = true;
-
       const slide = getCurrentSlide();
-      if (slide.id) {
-        chosenAnswers[slide.id] = slide.options[choiceIdx];
-      }
+      if (slide.id) chosenAnswers[slide.id] = slide.options[choiceIdx];
 
       const correctIndices = getCorrectIndices(slide);
       const buttons = [...stage.querySelectorAll("button.option")];
       const feedback = document.getElementById("feedback");
       const actions = document.getElementById("actions");
-      const isLast = index === GAME_SLIDES.length - 1 && !slide.isBonusQuestion;
+      const isLast = index === GAME_SLIDES.length - 1 && !slide.isBonusQuestion && !slide.isFinalGiftQuestion;
 
       buttons.forEach(b => (b.disabled = true));
-      correctIndices.forEach(i => {
-        if (buttons[i]) buttons[i].classList.add("correct");
-      });
+      correctIndices.forEach(i => { if (buttons[i]) buttons[i].classList.add("correct"); });
 
+      const reactionSlides = [];
       if (correctIndices.includes(choiceIdx)) {
         score++;
         canRetry = false;
         feedback.className = "feedback ok";
-        feedback.textContent = slide.explanation ? `Correct! ${slide.explanation}` : "Correct!";
+        feedback.textContent = "Correct!";
         actions.innerHTML = `<button class="primary" id="nextBtn">${isLast ? "Finish" : "Next"}</button>`;
         document.getElementById("nextBtn").onclick = nextSlide;
+        if (slide.explanation) reactionSlides.push({ type: "reaction", text: slide.explanation, buttonText: "Next" });
       } else {
         buttons[choiceIdx].classList.add("wrong");
         canRetry = true;
         feedback.className = "feedback bad";
-        feedback.textContent = slide.wrongMessage || WRONG_RETRY_MESSAGE;
+        feedback.textContent = "Wrong!";
         actions.innerHTML = `
           <button class="secondary" id="retryBtn">Try Again</button>
           <button class="primary" id="nextBtn">${isLast ? "Finish" : "Next"}</button>
         `;
         document.getElementById("retryBtn").onclick = retryQuestion;
         document.getElementById("nextBtn").onclick = nextSlide;
+        const wrongText = slide.wrongMessage || WRONG_RETRY_MESSAGE;
+        if (wrongText) reactionSlides.push({ type: "reaction", text: wrongText, status: "wrong", buttonText: "Next" });
       }
 
       if (slide.isBonusQuestion) {
-        queuedSlides = [
-          {
-            type: "final_text",
-            tag: "Game Over",
-            text: GODDESS_GAME_OVER_MESSAGE,
-            isGameOver: true
-          }
-        ];
+        queuedSlides = [...reactionSlides, { type: "final_text", tag: "Game Over", text: GODDESS_GAME_OVER_MESSAGE, isGameOver: true }];
       } else if (slide.optionNextQueue && slide.optionNextQueue[choiceIdx]) {
-        queuedSlides = [...slide.optionNextQueue[choiceIdx]];
+        queuedSlides = [...reactionSlides, ...slide.optionNextQueue[choiceIdx]];
       } else if (slide.optionNextSlides && slide.optionNextSlides[choiceIdx]) {
-        queuedSlides = [slide.optionNextSlides[choiceIdx]];
+        const nextSlideObj = { ...slide.optionNextSlides[choiceIdx] };
+        if (slide.id === "q_first_meet" && choiceIdx === 1) {
+          nextSlideObj.text = isGoddess()
+            ? "yaa you can be the goddess and I can be the devotee"
+            : "in a temple";
+          nextSlideObj.repeatQuestion = true;
+          nextSlideObj.buttonText = "Try Again";
+        }
+        if (nextSlideObj.dynamicNoEnding) {
+          nextSlideObj.text = isGoddess()
+            ? "my godess , I am sorry that this devotee fucked up, please enjoy the next gift and a humble kinder joy"
+            : "I am sorry I hope you enjoy the next gift and a kinder joy";
+        }
+        queuedSlides = [...reactionSlides, nextSlideObj];
+      } else if (reactionSlides.length) {
+        queuedSlides = reactionSlides;
       }
-
       updateHud();
     }
 
@@ -656,39 +512,38 @@
     }
 
     function maybeQueueEndBranch() {
-      if (choseAllFedUpOptions()) {
-        queuedSlides = [
-          {
-            type: "final_text",
-            tag: "Game Over",
-            text: APOLOGY_GAME_OVER_MESSAGE,
-            isGameOver: true
-          }
-        ];
+      const fedUp = choseAllFedUpOptions();
+      if (fedUp) {
+        queuedSlides = [{ type: "final_text", tag: "Game Over", text: APOLOGY_GAME_OVER_MESSAGE, isGameOver: true }];
         return true;
       }
-
-      if (isGoddess() && !goddessBonusShown) {
+      if (!fedUp && isGoddess() && !goddessBonusShown) {
         goddessBonusShown = true;
-        queuedSlides = [
-          {
-            id: "q_goddess_bonus",
-            type: "question",
-            question: "goddess what will thi choose",
-            options: [
-              "Doomsday",
-              "dune",
-              "cheesecake",
-              "another kinder joy"
-            ],
-            answerIndices: [0, 1, 2, 3],
-            isBonusQuestion: true
-          }
-        ];
+        queuedSlides = [{
+          id: "q_goddess_bonus",
+          type: "question",
+          question: "what will you like to have",
+          options: ["doomsday", "dune", "cheesecake", "another kinder joy"],
+          answerIndices: [0, 1, 2, 3],
+          isBonusQuestion: true
+        }];
         return true;
       }
-
-      return false;
+      queuedSlides = [{
+        id: "q_excited_another_gift",
+        type: "question",
+        question: "are you excited for another gift",
+        options: ["yes", "fuck yes", "hell yes", "give it to me already"],
+        answerIndices: [0, 1, 2, 3],
+        optionNextQueue: {
+          0: [{ type: "reaction", text: "🫠🫠 here", buttonText: "Finish", isGameOver: true }],
+          1: [{ type: "reaction", text: "🫠🫠 here", buttonText: "Finish", isGameOver: true }],
+          2: [{ type: "reaction", text: "🫠🫠 here", buttonText: "Finish", isGameOver: true }],
+          3: [{ type: "reaction", text: "🫠🫠 here", buttonText: "Finish", isGameOver: true }]
+        },
+        isFinalGiftQuestion: true
+      }];
+      return true;
     }
 
     function nextSlide() {
@@ -699,14 +554,13 @@
           render();
           return;
         }
-
+        if (finishedQueued && finishedQueued.repeatQuestion && queuedSlides.length === 0) {
+          render();
+          return;
+        }
         const currentSlide = GAME_SLIDES[index];
         if (queuedSlides.length === 0) {
-          if (
-            currentSlide &&
-            currentSlide.id === "q_food" &&
-            normalizeChoice(chosenAnswers.q_food).startsWith("aur aise question mat pooch")
-          ) {
+          if (currentSlide && currentSlide.id === "q_food" && normalizeChoice(chosenAnswers.q_food).startsWith("aur aise question mat pooch")) {
             if (maybeQueueEndBranch()) {
               render();
               return;
@@ -715,13 +569,11 @@
             render();
             return;
           }
-
           index++;
         }
         render();
         return;
       }
-
       const currentSlide = GAME_SLIDES[index];
       if (currentSlide && currentSlide.id === "q_next_gift") {
         if (maybeQueueEndBranch()) {
@@ -729,7 +581,6 @@
           return;
         }
       }
-
       index++;
       render();
     }
@@ -745,21 +596,17 @@
     document.addEventListener("keydown", (e) => {
       if (queuedSlides.length === 0 && index >= GAME_SLIDES.length) return;
       const slide = getCurrentSlide();
-
       if (slide.type === "final_text") return;
-
       if ((slide.type === "intro" || slide.type === "preview" || slide.type === "reaction") && (e.key === "Enter" || e.key === " ")) {
         e.preventDefault();
         nextSlide();
         return;
       }
-
       if (slide.type === "question") {
         const key = e.key.toUpperCase();
         const letterIdx = LETTERS.indexOf(key);
         const numIdx = Number(e.key) - 1;
         const idx = letterIdx >= 0 ? letterIdx : numIdx;
-
         if (!answered && idx >= 0 && idx < slide.options.length) {
           selectAnswer(idx);
         } else if (answered && canRetry && (e.key === "r" || e.key === "R")) {
